@@ -30,6 +30,7 @@ Controllers on RS-485 (BACnet MS/TP, Modbus RTU) need a BACnet router or a Modbu
 - Basic (free): scan all four protocols, read BACnet points and Modbus registers, up to 100 devices a day.
 - Pro (subscription): adds OPC UA, Modbus device types, commands, schedule editing and exports.
 - Engineer (subscription): adds Niagara over oBIX, command history and the PDF commissioning report.
+- Pro and Engineer start with a one-week free trial.
 - Releasing a command is free in every plan. Prices are shown in the App Store.
 
 ## Privacy
